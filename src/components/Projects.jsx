@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Github, ExternalLink } from "lucide-react";
-import aitutorimg from "../assets/ai-tutor.png"
+import aitutorimg from "../assets/tutor.png"
 import portfolioimg from "../assets/portfolio.png"
 import todolistimg from "../assets/todo-list.png"
 
