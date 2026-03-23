@@ -1,8 +1,8 @@
 import { motion } from "framer-motion";
 import { Github, ExternalLink } from "lucide-react";
-import aitutorimg from "../assets/tutor.png"
-import portfolioimg from "../assets/portfolio.png"
-import todolistimg from "../assets/todo-list.png"
+import tutor from "../assets/tutor.png"
+import portfolio from "../assets/portfolio.png"
+import todolist from "../assets/todolist.png"
 
 const Projects = ({ darkMode }) => {
   const lightColors = {
@@ -38,23 +38,15 @@ const Projects = ({ darkMode }) => {
     {
       name: "AI Tutor",
       summary: "An AI-powered tutor web app that helps users learn programming concepts interactively.",
-      image: aitutorimg,
+      image: tutor,
       tech: ["React", "Node.js", "Express", "MongoDB", "AI/ML"],
       liveLink: "https://ai-tutor-h7b1.vercel.app/",
       githubLink: "https://github.com/SyedAdeebAhmed/AI_Tutor.git",
     },
     {
-      name: "Portfolio Website",
-      summary: "A personal portfolio website showcasing projects and skills with modern design.",
-      image: portfolioimg,
-      tech: ["Next.js", "Tailwind CSS", "Framer Motion"],
-      liveLink: "https://yourportfolio.com",
-      githubLink: "https://github.com/username/portfolio",
-    },
-    {
       name: "Todo List",
       summary: "A task management app that allows users to create, update, and delete tasks efficiently.",
-      image: todolistimg,
+      image: todolist,
       tech: ["React", "Node.js", "Express", "MongoDB"],
       liveLink: "https://todo-list-app-sigma-fawn.vercel.app/",
       githubLink: "https://github.com/SyedAdeebAhmed/Todo-List-App.git",
