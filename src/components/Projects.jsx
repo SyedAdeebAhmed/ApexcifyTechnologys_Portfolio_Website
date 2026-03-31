@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { Github, ExternalLink } from "lucide-react";
 import tutor from "../assets/tutor.png"
-import portfolio from "../assets/portfolio.png"
 import todolist from "../assets/todolist.png"
 
 const Projects = ({ darkMode }) => {
